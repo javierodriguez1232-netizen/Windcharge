@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "windmacro",
+  "version": "1.0.0",
+  "name": "Wind Charge Macro",
+  "description": "Singleplayer showcase key: look down, throw a wind charge, look back up.",
+  "environment": "client",
+  "entrypoints": { "client": ["showcase.windmacro.WindMacro"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "fabric-api": "*" }
+}
